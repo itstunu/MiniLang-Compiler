@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MiniLang Compiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ MiniLang Compiler</h1>
+            <p>A Tiny Programming Language Compiler</p>
+        </header>
+
+        <div class="main">
+            <div class="panel">
+                <h3>📝 Code Editor</h3>
+                <textarea id="code">BEGIN
+INT x;
+INT y;
+x = 10;
+y = x + 5;
+PRINT y;
+END</textarea>
+                <div class="buttons">
+                    <button onclick="compileCode()">▶ Compile</button>
+                    <button onclick="clearOutput()" class="btn-clear">🗑 Clear</button>
+                    <button onclick="loadSample('sample1')" class="btn-sample">📄 Sample 1</button>
+                    <button onclick="loadSample('sample2')" class="btn-sample">📄 Sample 2</button>
+                    <button onclick="loadSample('error')" class="btn-error">❌ Error Test</button>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>📊 Output</h3>
+                <div id="output">
+                    <span class="placeholder">💡 Write code and click Compile</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>MiniLang Compiler &copy; 2026 | Green University of Bangladesh</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
